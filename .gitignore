@@ -1,0 +1,38 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Generated files
+*.log
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local datasets and databases
+*.duckdb
+*.db
+
+# Local generated data
+src/data/
+
+# Logs
+*.log
+
+# Windows system files
+Saved Games/
+desktop.ini
+Thumbs.db

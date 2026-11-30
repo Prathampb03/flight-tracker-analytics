@@ -1,0 +1,11 @@
+
+pandas
+pyarrow
+google-cloud-storage
+duckdb
+python-dotenv
+pydeck
+streamlit
+psycopg2-binary
+requests
+sqlglot
